@@ -16,3 +16,5 @@ Each README includes:
 - figure examples stored in the local `figures/` directory.
 
 The examples are designed to be realistic and easy to adapt into an analysis repo or teaching project.
+
+We're done with this. ARCHIVED. RsYi2VH2y6U
